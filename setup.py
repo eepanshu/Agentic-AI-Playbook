@@ -13,16 +13,16 @@ with open("requirements.txt", "r", encoding="utf-8") as fh:
 setup(
     name="agentic-ai-playbook",
     version="1.0.0",
-    author="Agentic AI Playbook Contributors",
-    author_email="your.email@example.com",
+    author="Deepanshu B",
+    author_email="deepanshu.b@example.com",
     description="A comprehensive collection of resources, design patterns, and implementations for building Agentic AI systems",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/yourusername/agentic-ai-playbook",
+    url="https://github.com/eepanshu/Agentic-AI-Playbook",
     project_urls={
-        "Bug Tracker": "https://github.com/yourusername/agentic-ai-playbook/issues",
-        "Documentation": "https://github.com/yourusername/agentic-ai-playbook/docs",
-        "Source Code": "https://github.com/yourusername/agentic-ai-playbook",
+        "Bug Tracker": "https://github.com/eepanshu/Agentic-AI-Playbook/issues",
+        "Documentation": "https://github.com/eepanshu/Agentic-AI-Playbook/docs",
+        "Source Code": "https://github.com/eepanshu/Agentic-AI-Playbook",
     },
     packages=find_packages(exclude=["tests*", "docs*"]),
     classifiers=[

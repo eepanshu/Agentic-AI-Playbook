@@ -46,8 +46,8 @@ This playbook is inspired by Anthropic's "Building Effective Agents" research an
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/agentic-ai-playbook.git
-   cd agentic-ai-playbook
+   git clone https://github.com/eepanshu/Agentic-AI-Playbook.git
+   cd Agentic-AI-Playbook
    ```
 
 2. **Install dependencies**
@@ -166,8 +166,8 @@ Please see our [Contributing Guidelines](CONTRIBUTING.md) for details.
 
 ```bash
 # Fork the repo, then:
-git clone https://github.com/yourusername/agentic-ai-playbook.git
-cd agentic-ai-playbook
+git clone https://github.com/eepanshu/Agentic-AI-Playbook.git
+cd Agentic-AI-Playbook
 pip install -r requirements-dev.txt
 pre-commit install
 ```
@@ -204,7 +204,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **⭐ Star this repository if you find it helpful!**
 
-[Report Bug](https://github.com/yourusername/agentic-ai-playbook/issues) • [Request Feature](https://github.com/yourusername/agentic-ai-playbook/issues) • [Join Discussion](https://github.com/yourusername/agentic-ai-playbook/discussions)
+[Report Bug](https://github.com/eepanshu/Agentic-AI-Playbook/issues) • [Request Feature](https://github.com/eepanshu/Agentic-AI-Playbook/issues) • [Join Discussion](https://github.com/eepanshu/Agentic-AI-Playbook/discussions)
 
 </div>
 
